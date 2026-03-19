@@ -2,7 +2,7 @@ function totalPaginas(biblioteca) {
   let total = 0;
 
   biblioteca.libros.forEach(libro => {
-total += libro.paginas;});
+total=total+ libro.paginas;});
 return total;
 }
 

@@ -3,7 +3,7 @@ function promedioEstudiantes(estudiantes) {
     let suma = 0;
 
     for (let i = 0; i < estudiante.notas.length; i++) {
-      suma += estudiante.notas[i];
+      suma=suma+ estudiante.notas[i];
     }
 
     let  promedio=suma / estudiante.notas.length;

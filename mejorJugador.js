@@ -1,27 +1,25 @@
 function mejorJugador(jugadores) {
   let mejorNombre = "";
-  let mayorPuntaje = 0;
+  let mejorPuntaje = 0;
 
   jugadores.forEach(jugador => {
     let suma = 0;
 
     jugador.puntos.forEach(punto => {
-      suma += punto;
+      suma=suma+ punto;
     });
 
-    if (suma > mayorPuntaje) {
-      mayorPuntaje = suma;
+    if (suma > mejorPuntaje) {
+      mejorPuntaje = suma;
       mejorNombre = jugador.nombre;
     }
   });
 
-  console.log(mejorNombre + " - " + mayorPuntaje);
+  console.log(mejorNombre + mejorPuntaje);
 }
-
-// Ejemplo
-const jugadores = [
-  { nombre: "Carlos", puntos: [10, 20, 30] },
-  { nombre: "Maria", puntos: [15, 25, 10] }
+let jugadores = [
+  { nombre: "juan", puntos: [10, 50, 30] },
+  { nombre: "camilo", puntos: [15, 15, 10] }
 ];
 
-mejorJugador(jugadores); // Carlos - 60
+mejorJugador(jugadores);

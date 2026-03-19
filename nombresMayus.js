@@ -15,18 +15,18 @@ function nombresMayusculas(letras) {
       let letra = nombre[i];
 
       if (mapa[letra]) {
-        nuevo += mapa[letra];
+        nuevo=nuevo + mapa[letra];
       } else {
-        nuevo += letra;
+        nuevo=nuevo+ letra;
       }  }
 return { nombre: nuevo };
 });
 }
 
 let  daticos = [
-  { nombre: "ana" },
-  { nombre: "luis" },
-  { nombre: "carlos" }
+  { nombre: "pepito" },
+  { nombre: "juanito" },
+  { nombre: "juanita" }
 ];
 
 console.log(nombresMayusculas(daticos));
